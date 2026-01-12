@@ -1,2 +1,6 @@
 modal
 langchain-openai
+numpy
+fastapi
+# chatterbox-tts
+# scipy
